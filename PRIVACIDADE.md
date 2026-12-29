@@ -13,20 +13,27 @@ O app não tem cadastro, login, anúncios, rastreamento nem ferramentas de anál
 
 ## O que fica salvo no seu aparelho
 
-Algumas informações ficam guardadas **somente no seu celular**, para o app lembrar do seu uso:
+Algumas informações ficam guardadas no seu celular, para o app lembrar do seu uso:
 
 - progresso e estatísticas do modo Treino;
-- preferências (tema, rótulos);
-- imagens de textura e arquivos de mapa (GeoJSON) que você mesmo importar.
+- preferências (tema, rótulos).
 
-Esses dados nunca saem do aparelho. Você pode apagá-los pelo próprio app (menu ⋯ → "Zerar
-progresso do treino") ou nas configurações do Android, em Apps → geoTotal → Armazenamento →
-Limpar dados. Desinstalar o app também os apaga.
+O app não envia esses dados para nós nem para outras empresas. O progresso você apaga pelo próprio
+app (menu ☰ → Seus dados → "Zerar todo o progresso"). Para apagar tudo, use as configurações do
+Android, em Apps → geoTotal → Armazenamento → Limpar dados, ou desinstale o app.
+
+## Cópia automática do Android
+
+Se a cópia de segurança do Google estiver ligada no seu celular, o próprio Android pode guardar uma
+cópia do progresso e das preferências na sua conta Google, para você recuperar ao trocar de aparelho
+ou reinstalar o app. Nós não temos acesso a ela. Para desligar ou apagar essa cópia, use as
+configurações de cópia de segurança do Google no celular.
 
 ## Arquivos que você escolhe
 
-Ao exportar (CSV) ou importar arquivos, o app abre o seletor de arquivos do Android e só acessa o
-arquivo que você escolher. Nada é enviado para a internet.
+Ao salvar ou restaurar o seu progresso, o app abre o seletor de arquivos do Android e só acessa o
+arquivo que você escolher. O app não envia nada para a internet, e onde guardar o arquivo é decisão
+sua.
 
 ## Conexões com a internet
 
