@@ -1,6 +1,6 @@
 # Política de privacidade do geoTotal
 
-Última atualização: 26 de setembro de 2026
+Última atualização: 29 de dezembro de 2026
 
 O geoTotal é um app gratuito e de código aberto criado por **alessandrocdrx**
 (https://github.com/alessandrocdrx), que mostra países, capitais e regiões do mundo num globo
@@ -16,12 +16,12 @@ O app não tem cadastro, login, anúncios, rastreamento nem ferramentas de anál
 Algumas informações ficam guardadas **somente no seu celular**, para o app lembrar do seu uso:
 
 - progresso e estatísticas do modo Treino;
-- filtros favoritos e preferências (tema, rótulos);
+- preferências (tema, rótulos);
 - imagens de textura e arquivos de mapa (GeoJSON) que você mesmo importar.
 
 Esses dados nunca saem do aparelho. Você pode apagá-los pelo próprio app (menu ⋯ → "Zerar
-progresso do treino" e "Apagar dados de mapa salvos") ou nas configurações do Android, em
-Apps → geoTotal → Armazenamento → Limpar dados. Desinstalar o app também os apaga.
+progresso do treino") ou nas configurações do Android, em Apps → geoTotal → Armazenamento →
+Limpar dados. Desinstalar o app também os apaga.
 
 ## Arquivos que você escolhe
 
